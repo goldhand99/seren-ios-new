@@ -1,0 +1,706 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0AC003BE6B4CD788B31EAC3A /* AsyncButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77DE50990CF9CD67C81A61FB /* AsyncButton.swift */; };
+		0C53F1DB3BA9385BA1C9E02D /* SheetService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53DCB8BFA8E9ACA2C08DA38C /* SheetService.swift */; };
+		0DA44A051340B53713310621 /* NavigationScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B766241C4EB188F51EC6806 /* NavigationScreen.swift */; };
+		1101CA7DF30E3B9F707D5D5A /* FeelingEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 205B13F582A11882D254D47C /* FeelingEntry.swift */; };
+		189AA5090BCC4E1EA956EB04 /* OnboardingPageContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91F6BDD748801A5FB9DFCF3D /* OnboardingPageContainerView.swift */; };
+		2508A75D2EDC5141AE668FD4 /* JournalAPIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2A877C950A7A4F03D782519 /* JournalAPIService.swift */; };
+		297DA3DD57FFAF63CFB297E2 /* SerenButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C2514B8F4023AD74E3CA711 /* SerenButtonStyle.swift */; };
+		348B7B5E2EE46A087251220B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7AF0D4F60DF73743B93A605B /* Assets.xcassets */; };
+		3533ADB49D56C6FD0C95AA39 /* SerenTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83D943B8599F61D07371E6B2 /* SerenTextField.swift */; };
+		37606999CCEEC9D23DAA004A /* MainAppCoordinatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3996253ED7432FC45C4F8C5 /* MainAppCoordinatorView.swift */; };
+		3ADBBBE4E260E01BB062B4D3 /* CoordinatedViewModifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 894C1715AAB99CE533F2164A /* CoordinatedViewModifier.swift */; };
+		3AF4B0274961E571C0095D7C /* OnboardingPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2BA8A72D7D89BF1ACD83219 /* OnboardingPage.swift */; };
+		3D3205533216A51E2B49CA25 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 688CCE3CED540D1F6EFC1F44 /* APIClient.swift */; };
+		41D8A9F3E9E769479BD1B8FF /* JournalResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AC43B07A4FE2CCD64421574 /* JournalResultView.swift */; };
+		44A74EE9843DADF5681D6168 /* CoordinatorBinding.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEC1CAF2FB02FD8EDA71EE9F /* CoordinatorBinding.swift */; };
+		466ECE14C414AC6628DD837E /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 28C46EE42206B0A4602D8D5B /* FirebaseFirestore */; };
+		46B47BD92D2B4DE3D3F370BD /* NamePageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0776694DB1AF5987C51CB10C /* NamePageView.swift */; };
+		47CE8438CDABBDD798A08A71 /* WelcomePageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CF9130A78053B3AE0FA7CA4 /* WelcomePageView.swift */; };
+		48AF5DFFF660127C03D26D0E /* HapticService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50C663882CD91794BC95A909 /* HapticService.swift */; };
+		4971EE3C50674FB6F63CB5F5 /* FeelingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4524863338C139D1DCC1DDD2 /* FeelingsViewModel.swift */; };
+		49B41F794BB985788CE1D671 /* FeelingStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 051115FA1D434D20EA11F2AB /* FeelingStore.swift */; };
+		50E7A8171815C91FF0B71733 /* SerenFonts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 351BACDA47B89D330D69937B /* SerenFonts.swift */; };
+		5B446312A83AAF77F02DA037 /* AddFeelingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9F19F19CF05202C741C6352 /* AddFeelingView.swift */; };
+		5BFC4B456E774F04127ECFBB /* SerenAIApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2CB15640F784B664406E6BE /* SerenAIApp.swift */; };
+		67C3514B846022DEC9180337 /* NavigationItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DC31949DBBDBB0446742B2B /* NavigationItem.swift */; };
+		6B06F98FF0E5878027DCB467 /* NavigationStackWithCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C6179465CAB42EC7487209B /* NavigationStackWithCoordinator.swift */; };
+		6C05B93321A57D7A7FBBAAE3 /* Emotion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07D12B95241BCD75A0251389 /* Emotion.swift */; };
+		726110365200AB718B552B64 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 8A527CDC9AC232D88D95F9A5 /* FirebaseAuth */; };
+		73EC0DA427512E71EAD95E27 /* KeyStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78A5426EB659BD2CBE8D4C4D /* KeyStore.swift */; };
+		7D4157C91D9A5268008118D9 /* FeelingsEntryRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85BF3773B1EF7FD371537C50 /* FeelingsEntryRow.swift */; };
+		8220492D361BE09A6542F142 /* ProfilePageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEC83FC4F6EF82A69D9E3EFE /* ProfilePageView.swift */; };
+		887F7CCD34816087C393E108 /* UserDefaultsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D748F6A22BC7CFDBC7AB185 /* UserDefaultsStore.swift */; };
+		8FC0681E1203D400AE240B69 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 23283F4989672CA5340C5DC4 /* GoogleService-Info.plist */; };
+		93039A4631CB6EAC5E61E039 /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63D5A51A7E97E6FA75989F0C /* AppViewModel.swift */; };
+		952E5460D54E33C2DE1F27BC /* View+ReadSize.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D233EB2D554261E1A056EE7 /* View+ReadSize.swift */; };
+		9C11FBAED4C1892213FD79AE /* ProfileCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CA9A35186E2A04EB034AE50 /* ProfileCoordinator.swift */; };
+		9DC034E1029B74E1E836EC3D /* Font+Seren.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCD971E71EB70A204B3C5689 /* Font+Seren.swift */; };
+		A5A655EDA7B91C529CA31337 /* AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41A005DA0B7FDFC7EA4ED1AD /* AuthService.swift */; };
+		ACD03DC0D5BF0B639F2668F2 /* FeelingsCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE866EA73D2DC7F07EA3B7EF /* FeelingsCoordinator.swift */; };
+		C04E30B22EC5BFA7FA1F77CB /* OnboardingContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E643FFB03A98BDE6F6E4F41 /* OnboardingContainerView.swift */; };
+		C1666FC79AD47A33DC7CEDF4 /* JournalViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBAC3A4EFB8289FB85EC2AEF /* JournalViewModel.swift */; };
+		C2BF09C2A130884E2C51FFE6 /* ErrorBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1266298442E2BCD9246C207D /* ErrorBanner.swift */; };
+		C2F5C93EB09FE6D149FE198C /* OnboardingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB8DDC4BB36B0EF6A03FF3C7 /* OnboardingViewModel.swift */; };
+		CCB66E5FCDB445AE3632888D /* View+Coordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 890038E4696F32051880F694 /* View+Coordinator.swift */; };
+		D069358045DCA14D15C4805E /* NavigationFlowCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27A2D3A4489306195BBEE7A9 /* NavigationFlowCoordinator.swift */; };
+		D80A6B694116E143D2D4B96C /* JournalAnalysis.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE54266E3AB2F73D7E677415 /* JournalAnalysis.swift */; };
+		DBFBB87FD5FC59219316E836 /* SerenColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEF493119EB89A1842078309 /* SerenColors.swift */; };
+		DFEDE7A78BC797E004C1ED1A /* FeelingsPageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B51B2A3118EEFF8E7D3FA8B /* FeelingsPageView.swift */; };
+		E212DD197FF20C6DEFC00427 /* JournalPageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31AC6EF4DC6595EE48EBB789 /* JournalPageView.swift */; };
+		E30A947520B0CAE4F457C5F7 /* AppRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02959173E365AF45378AF250 /* AppRootView.swift */; };
+		E549230DCAC68408612EE3FF /* UserDefault.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30E37063DD343A02DABF241E /* UserDefault.swift */; };
+		E7172D440BD040CC3A011F0C /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7BDAD97003F1DFE76941E28 /* SplashView.swift */; };
+		E9E542D94F722B62E4EFE090 /* EmotionChip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AA49D417BE0561CE4761838 /* EmotionChip.swift */; };
+		F8A3C48B6536CA32E3F0CC6F /* MainAppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AB785B3D3C1F106B5762B20 /* MainAppCoordinator.swift */; };
+		FA8D45B96FB573971A7766DB /* OnboardingCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7821D6A19F13631B4E015ACF /* OnboardingCoordinator.swift */; };
+		FC700C817016CDFC83C1A936 /* JournalCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 822B9E45CD8A10A2DD08089D /* JournalCoordinator.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		02959173E365AF45378AF250 /* AppRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRootView.swift; sourceTree = "<group>"; };
+		051115FA1D434D20EA11F2AB /* FeelingStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeelingStore.swift; sourceTree = "<group>"; };
+		0776694DB1AF5987C51CB10C /* NamePageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NamePageView.swift; sourceTree = "<group>"; };
+		07D12B95241BCD75A0251389 /* Emotion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Emotion.swift; sourceTree = "<group>"; };
+		0AC43B07A4FE2CCD64421574 /* JournalResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalResultView.swift; sourceTree = "<group>"; };
+		1266298442E2BCD9246C207D /* ErrorBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorBanner.swift; sourceTree = "<group>"; };
+		205B13F582A11882D254D47C /* FeelingEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeelingEntry.swift; sourceTree = "<group>"; };
+		23283F4989672CA5340C5DC4 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		27A2D3A4489306195BBEE7A9 /* NavigationFlowCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationFlowCoordinator.swift; sourceTree = "<group>"; };
+		2C6179465CAB42EC7487209B /* NavigationStackWithCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationStackWithCoordinator.swift; sourceTree = "<group>"; };
+		30E37063DD343A02DABF241E /* UserDefault.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDefault.swift; sourceTree = "<group>"; };
+		31AC6EF4DC6595EE48EBB789 /* JournalPageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalPageView.swift; sourceTree = "<group>"; };
+		351BACDA47B89D330D69937B /* SerenFonts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SerenFonts.swift; sourceTree = "<group>"; };
+		3AFC335196E924526DA51426 /* SerenAI.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = SerenAI.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		41A005DA0B7FDFC7EA4ED1AD /* AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthService.swift; sourceTree = "<group>"; };
+		4524863338C139D1DCC1DDD2 /* FeelingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeelingsViewModel.swift; sourceTree = "<group>"; };
+		4AB785B3D3C1F106B5762B20 /* MainAppCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainAppCoordinator.swift; sourceTree = "<group>"; };
+		4B51B2A3118EEFF8E7D3FA8B /* FeelingsPageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeelingsPageView.swift; sourceTree = "<group>"; };
+		4C2514B8F4023AD74E3CA711 /* SerenButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SerenButtonStyle.swift; sourceTree = "<group>"; };
+		4DC31949DBBDBB0446742B2B /* NavigationItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationItem.swift; sourceTree = "<group>"; };
+		50C663882CD91794BC95A909 /* HapticService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticService.swift; sourceTree = "<group>"; };
+		53DCB8BFA8E9ACA2C08DA38C /* SheetService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SheetService.swift; sourceTree = "<group>"; };
+		5AA49D417BE0561CE4761838 /* EmotionChip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmotionChip.swift; sourceTree = "<group>"; };
+		63D5A51A7E97E6FA75989F0C /* AppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppViewModel.swift; sourceTree = "<group>"; };
+		688CCE3CED540D1F6EFC1F44 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		6CA9A35186E2A04EB034AE50 /* ProfileCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileCoordinator.swift; sourceTree = "<group>"; };
+		77DE50990CF9CD67C81A61FB /* AsyncButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AsyncButton.swift; sourceTree = "<group>"; };
+		7821D6A19F13631B4E015ACF /* OnboardingCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingCoordinator.swift; sourceTree = "<group>"; };
+		78A5426EB659BD2CBE8D4C4D /* KeyStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyStore.swift; sourceTree = "<group>"; };
+		7AF0D4F60DF73743B93A605B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7D748F6A22BC7CFDBC7AB185 /* UserDefaultsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDefaultsStore.swift; sourceTree = "<group>"; };
+		7E643FFB03A98BDE6F6E4F41 /* OnboardingContainerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingContainerView.swift; sourceTree = "<group>"; };
+		822B9E45CD8A10A2DD08089D /* JournalCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalCoordinator.swift; sourceTree = "<group>"; };
+		83D943B8599F61D07371E6B2 /* SerenTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SerenTextField.swift; sourceTree = "<group>"; };
+		85BF3773B1EF7FD371537C50 /* FeelingsEntryRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeelingsEntryRow.swift; sourceTree = "<group>"; };
+		890038E4696F32051880F694 /* View+Coordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+Coordinator.swift"; sourceTree = "<group>"; };
+		894C1715AAB99CE533F2164A /* CoordinatedViewModifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoordinatedViewModifier.swift; sourceTree = "<group>"; };
+		8D233EB2D554261E1A056EE7 /* View+ReadSize.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+ReadSize.swift"; sourceTree = "<group>"; };
+		91F6BDD748801A5FB9DFCF3D /* OnboardingPageContainerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingPageContainerView.swift; sourceTree = "<group>"; };
+		9B766241C4EB188F51EC6806 /* NavigationScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationScreen.swift; sourceTree = "<group>"; };
+		9CF9130A78053B3AE0FA7CA4 /* WelcomePageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomePageView.swift; sourceTree = "<group>"; };
+		A2CB15640F784B664406E6BE /* SerenAIApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SerenAIApp.swift; sourceTree = "<group>"; };
+		AE866EA73D2DC7F07EA3B7EF /* FeelingsCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeelingsCoordinator.swift; sourceTree = "<group>"; };
+		CCD971E71EB70A204B3C5689 /* Font+Seren.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Font+Seren.swift"; sourceTree = "<group>"; };
+		CE54266E3AB2F73D7E677415 /* JournalAnalysis.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalAnalysis.swift; sourceTree = "<group>"; };
+		CEC83FC4F6EF82A69D9E3EFE /* ProfilePageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfilePageView.swift; sourceTree = "<group>"; };
+		E7BDAD97003F1DFE76941E28 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		EEC1CAF2FB02FD8EDA71EE9F /* CoordinatorBinding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoordinatorBinding.swift; sourceTree = "<group>"; };
+		EEF493119EB89A1842078309 /* SerenColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SerenColors.swift; sourceTree = "<group>"; };
+		F2A877C950A7A4F03D782519 /* JournalAPIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalAPIService.swift; sourceTree = "<group>"; };
+		F2BA8A72D7D89BF1ACD83219 /* OnboardingPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingPage.swift; sourceTree = "<group>"; };
+		F3996253ED7432FC45C4F8C5 /* MainAppCoordinatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainAppCoordinatorView.swift; sourceTree = "<group>"; };
+		F9F19F19CF05202C741C6352 /* AddFeelingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddFeelingView.swift; sourceTree = "<group>"; };
+		FB8DDC4BB36B0EF6A03FF3C7 /* OnboardingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingViewModel.swift; sourceTree = "<group>"; };
+		FBAC3A4EFB8289FB85EC2AEF /* JournalViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalViewModel.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B9DD2ADBE2FF4C7E441DAA7B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				726110365200AB718B552B64 /* FirebaseAuth in Frameworks */,
+				466ECE14C414AC6628DD837E /* FirebaseFirestore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		063B6DD0F7786FD91E2EA1B4 = {
+			isa = PBXGroup;
+			children = (
+				A74648C136671636E1241D3A /* Sources */,
+				21FF20F200FA55643BEB89C5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		0D56D902CF4B463003F9501F /* MainApp */ = {
+			isa = PBXGroup;
+			children = (
+				4AB785B3D3C1F106B5762B20 /* MainAppCoordinator.swift */,
+				F3996253ED7432FC45C4F8C5 /* MainAppCoordinatorView.swift */,
+			);
+			path = MainApp;
+			sourceTree = "<group>";
+		};
+		0DAF27781FA26FC26BE5101C /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				CCD971E71EB70A204B3C5689 /* Font+Seren.swift */,
+				8D233EB2D554261E1A056EE7 /* View+ReadSize.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		1269447561181ACA2C55AA6A /* Journal */ = {
+			isa = PBXGroup;
+			children = (
+				822B9E45CD8A10A2DD08089D /* JournalCoordinator.swift */,
+				31AC6EF4DC6595EE48EBB789 /* JournalPageView.swift */,
+				0AC43B07A4FE2CCD64421574 /* JournalResultView.swift */,
+				FBAC3A4EFB8289FB85EC2AEF /* JournalViewModel.swift */,
+			);
+			path = Journal;
+			sourceTree = "<group>";
+		};
+		20B3CB5B255735314036D517 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				051115FA1D434D20EA11F2AB /* FeelingStore.swift */,
+				78A5426EB659BD2CBE8D4C4D /* KeyStore.swift */,
+				30E37063DD343A02DABF241E /* UserDefault.swift */,
+				7D748F6A22BC7CFDBC7AB185 /* UserDefaultsStore.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		21FF20F200FA55643BEB89C5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3AFC335196E924526DA51426 /* SerenAI.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		25E04D125B165F22980F9860 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				77DE50990CF9CD67C81A61FB /* AsyncButton.swift */,
+				5AA49D417BE0561CE4761838 /* EmotionChip.swift */,
+				1266298442E2BCD9246C207D /* ErrorBanner.swift */,
+				85BF3773B1EF7FD371537C50 /* FeelingsEntryRow.swift */,
+				83D943B8599F61D07371E6B2 /* SerenTextField.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		2B109F2F162CB1EB0F8F34A6 /* Pages */ = {
+			isa = PBXGroup;
+			children = (
+				0776694DB1AF5987C51CB10C /* NamePageView.swift */,
+				9CF9130A78053B3AE0FA7CA4 /* WelcomePageView.swift */,
+			);
+			path = Pages;
+			sourceTree = "<group>";
+		};
+		433D525515C1374F34FA1ABF /* Feelings */ = {
+			isa = PBXGroup;
+			children = (
+				71121E2160817F07905A3E23 /* Models */,
+				F9F19F19CF05202C741C6352 /* AddFeelingView.swift */,
+				AE866EA73D2DC7F07EA3B7EF /* FeelingsCoordinator.swift */,
+				4B51B2A3118EEFF8E7D3FA8B /* FeelingsPageView.swift */,
+				4524863338C139D1DCC1DDD2 /* FeelingsViewModel.swift */,
+			);
+			path = Feelings;
+			sourceTree = "<group>";
+		};
+		49F73207489B5F57DAA531A9 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				2B109F2F162CB1EB0F8F34A6 /* Pages */,
+				7E643FFB03A98BDE6F6E4F41 /* OnboardingContainerView.swift */,
+				7821D6A19F13631B4E015ACF /* OnboardingCoordinator.swift */,
+				F2BA8A72D7D89BF1ACD83219 /* OnboardingPage.swift */,
+				91F6BDD748801A5FB9DFCF3D /* OnboardingPageContainerView.swift */,
+				FB8DDC4BB36B0EF6A03FF3C7 /* OnboardingViewModel.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		5B8B5EFFA1EEAD700C19B3CE /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				6CA9A35186E2A04EB034AE50 /* ProfileCoordinator.swift */,
+				CEC83FC4F6EF82A69D9E3EFE /* ProfilePageView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		5BA94C0FDF1002A55B40E133 /* Modifiers */ = {
+			isa = PBXGroup;
+			children = (
+				4C2514B8F4023AD74E3CA711 /* SerenButtonStyle.swift */,
+			);
+			path = Modifiers;
+			sourceTree = "<group>";
+		};
+		600A4F1DDD0EED91B79D50A1 /* Coordinator */ = {
+			isa = PBXGroup;
+			children = (
+				894C1715AAB99CE533F2164A /* CoordinatedViewModifier.swift */,
+				EEC1CAF2FB02FD8EDA71EE9F /* CoordinatorBinding.swift */,
+				27A2D3A4489306195BBEE7A9 /* NavigationFlowCoordinator.swift */,
+				4DC31949DBBDBB0446742B2B /* NavigationItem.swift */,
+				9B766241C4EB188F51EC6806 /* NavigationScreen.swift */,
+				2C6179465CAB42EC7487209B /* NavigationStackWithCoordinator.swift */,
+				53DCB8BFA8E9ACA2C08DA38C /* SheetService.swift */,
+				890038E4696F32051880F694 /* View+Coordinator.swift */,
+			);
+			path = Coordinator;
+			sourceTree = "<group>";
+		};
+		68E7FC45C471094B03A00F25 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				CE54266E3AB2F73D7E677415 /* JournalAnalysis.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		6A93B4C4B10B9B019106BB76 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				600A4F1DDD0EED91B79D50A1 /* Coordinator */,
+				50C663882CD91794BC95A909 /* HapticService.swift */,
+				EEF493119EB89A1842078309 /* SerenColors.swift */,
+				351BACDA47B89D330D69937B /* SerenFonts.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		71121E2160817F07905A3E23 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				07D12B95241BCD75A0251389 /* Emotion.swift */,
+				205B13F582A11882D254D47C /* FeelingEntry.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		7A5E15F25D867122D35AFEF4 /* AppRoot */ = {
+			isa = PBXGroup;
+			children = (
+				02959173E365AF45378AF250 /* AppRootView.swift */,
+				63D5A51A7E97E6FA75989F0C /* AppViewModel.swift */,
+				E7BDAD97003F1DFE76941E28 /* SplashView.swift */,
+			);
+			path = AppRoot;
+			sourceTree = "<group>";
+		};
+		A74648C136671636E1241D3A /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				EFDFDCEA789CB2ABC8A8B9DB /* App */,
+				7A5E15F25D867122D35AFEF4 /* AppRoot */,
+				25E04D125B165F22980F9860 /* Components */,
+				0DAF27781FA26FC26BE5101C /* Extensions */,
+				5BA94C0FDF1002A55B40E133 /* Modifiers */,
+				E1A75D51D25124BB31B6AA8C /* Network */,
+				49F73207489B5F57DAA531A9 /* Onboarding */,
+				20B3CB5B255735314036D517 /* Persistence */,
+				F8723CF9EBF1D20CBEAE43A3 /* Services */,
+				6A93B4C4B10B9B019106BB76 /* Utilities */,
+				7AF0D4F60DF73743B93A605B /* Assets.xcassets */,
+				23283F4989672CA5340C5DC4 /* GoogleService-Info.plist */,
+				A2CB15640F784B664406E6BE /* SerenAIApp.swift */,
+			);
+			name = Sources;
+			path = SerenAI/Sources;
+			sourceTree = "<group>";
+		};
+		E1A75D51D25124BB31B6AA8C /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				68E7FC45C471094B03A00F25 /* Models */,
+				688CCE3CED540D1F6EFC1F44 /* APIClient.swift */,
+				F2A877C950A7A4F03D782519 /* JournalAPIService.swift */,
+			);
+			path = Network;
+			sourceTree = "<group>";
+		};
+		EFDFDCEA789CB2ABC8A8B9DB /* App */ = {
+			isa = PBXGroup;
+			children = (
+				433D525515C1374F34FA1ABF /* Feelings */,
+				1269447561181ACA2C55AA6A /* Journal */,
+				0D56D902CF4B463003F9501F /* MainApp */,
+				5B8B5EFFA1EEAD700C19B3CE /* Profile */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		F8723CF9EBF1D20CBEAE43A3 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				41A005DA0B7FDFC7EA4ED1AD /* AuthService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AF60B61C0080E68DCFD56D67 /* SerenAI */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 53C07BD08BB69B4D35346562 /* Build configuration list for PBXNativeTarget "SerenAI" */;
+			buildPhases = (
+				98A92B6DC247BCAAAF21D180 /* Sources */,
+				4F4F4B89904961C09BB75D15 /* Resources */,
+				B9DD2ADBE2FF4C7E441DAA7B /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SerenAI;
+			packageProductDependencies = (
+				8A527CDC9AC232D88D95F9A5 /* FirebaseAuth */,
+				28C46EE42206B0A4602D8D5B /* FirebaseFirestore */,
+			);
+			productName = SerenAI;
+			productReference = 3AFC335196E924526DA51426 /* SerenAI.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		443EE2D34858425CF86DAD77 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					AF60B61C0080E68DCFD56D67 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = CA0E7C9FCEABD98B6AD0ADFC /* Build configuration list for PBXProject "SerenAI" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 063B6DD0F7786FD91E2EA1B4;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				83A64D864F242F981538B999 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 21FF20F200FA55643BEB89C5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AF60B61C0080E68DCFD56D67 /* SerenAI */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4F4F4B89904961C09BB75D15 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				348B7B5E2EE46A087251220B /* Assets.xcassets in Resources */,
+				8FC0681E1203D400AE240B69 /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		98A92B6DC247BCAAAF21D180 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3D3205533216A51E2B49CA25 /* APIClient.swift in Sources */,
+				5B446312A83AAF77F02DA037 /* AddFeelingView.swift in Sources */,
+				E30A947520B0CAE4F457C5F7 /* AppRootView.swift in Sources */,
+				93039A4631CB6EAC5E61E039 /* AppViewModel.swift in Sources */,
+				0AC003BE6B4CD788B31EAC3A /* AsyncButton.swift in Sources */,
+				A5A655EDA7B91C529CA31337 /* AuthService.swift in Sources */,
+				3ADBBBE4E260E01BB062B4D3 /* CoordinatedViewModifier.swift in Sources */,
+				44A74EE9843DADF5681D6168 /* CoordinatorBinding.swift in Sources */,
+				6C05B93321A57D7A7FBBAAE3 /* Emotion.swift in Sources */,
+				E9E542D94F722B62E4EFE090 /* EmotionChip.swift in Sources */,
+				C2BF09C2A130884E2C51FFE6 /* ErrorBanner.swift in Sources */,
+				1101CA7DF30E3B9F707D5D5A /* FeelingEntry.swift in Sources */,
+				49B41F794BB985788CE1D671 /* FeelingStore.swift in Sources */,
+				ACD03DC0D5BF0B639F2668F2 /* FeelingsCoordinator.swift in Sources */,
+				7D4157C91D9A5268008118D9 /* FeelingsEntryRow.swift in Sources */,
+				DFEDE7A78BC797E004C1ED1A /* FeelingsPageView.swift in Sources */,
+				4971EE3C50674FB6F63CB5F5 /* FeelingsViewModel.swift in Sources */,
+				9DC034E1029B74E1E836EC3D /* Font+Seren.swift in Sources */,
+				48AF5DFFF660127C03D26D0E /* HapticService.swift in Sources */,
+				2508A75D2EDC5141AE668FD4 /* JournalAPIService.swift in Sources */,
+				D80A6B694116E143D2D4B96C /* JournalAnalysis.swift in Sources */,
+				FC700C817016CDFC83C1A936 /* JournalCoordinator.swift in Sources */,
+				E212DD197FF20C6DEFC00427 /* JournalPageView.swift in Sources */,
+				41D8A9F3E9E769479BD1B8FF /* JournalResultView.swift in Sources */,
+				C1666FC79AD47A33DC7CEDF4 /* JournalViewModel.swift in Sources */,
+				73EC0DA427512E71EAD95E27 /* KeyStore.swift in Sources */,
+				F8A3C48B6536CA32E3F0CC6F /* MainAppCoordinator.swift in Sources */,
+				37606999CCEEC9D23DAA004A /* MainAppCoordinatorView.swift in Sources */,
+				46B47BD92D2B4DE3D3F370BD /* NamePageView.swift in Sources */,
+				D069358045DCA14D15C4805E /* NavigationFlowCoordinator.swift in Sources */,
+				67C3514B846022DEC9180337 /* NavigationItem.swift in Sources */,
+				0DA44A051340B53713310621 /* NavigationScreen.swift in Sources */,
+				6B06F98FF0E5878027DCB467 /* NavigationStackWithCoordinator.swift in Sources */,
+				C04E30B22EC5BFA7FA1F77CB /* OnboardingContainerView.swift in Sources */,
+				FA8D45B96FB573971A7766DB /* OnboardingCoordinator.swift in Sources */,
+				3AF4B0274961E571C0095D7C /* OnboardingPage.swift in Sources */,
+				189AA5090BCC4E1EA956EB04 /* OnboardingPageContainerView.swift in Sources */,
+				C2F5C93EB09FE6D149FE198C /* OnboardingViewModel.swift in Sources */,
+				9C11FBAED4C1892213FD79AE /* ProfileCoordinator.swift in Sources */,
+				8220492D361BE09A6542F142 /* ProfilePageView.swift in Sources */,
+				5BFC4B456E774F04127ECFBB /* SerenAIApp.swift in Sources */,
+				297DA3DD57FFAF63CFB297E2 /* SerenButtonStyle.swift in Sources */,
+				DBFBB87FD5FC59219316E836 /* SerenColors.swift in Sources */,
+				50E7A8171815C91FF0B71733 /* SerenFonts.swift in Sources */,
+				3533ADB49D56C6FD0C95AA39 /* SerenTextField.swift in Sources */,
+				0C53F1DB3BA9385BA1C9E02D /* SheetService.swift in Sources */,
+				E7172D440BD040CC3A011F0C /* SplashView.swift in Sources */,
+				E549230DCAC68408612EE3FF /* UserDefault.swift in Sources */,
+				887F7CCD34816087C393E108 /* UserDefaultsStore.swift in Sources */,
+				CCB66E5FCDB445AE3632888D /* View+Coordinator.swift in Sources */,
+				952E5460D54E33C2DE1F27BC /* View+ReadSize.swift in Sources */,
+				47CE8438CDABBDD798A08A71 /* WelcomePageView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0B073EB9809FB3791990F98A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = SerenAI/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		5B2D622C0D49A7E291638255 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = SerenAI/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		62D3476D21041C02AAEC4FBC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = SerenAI/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.serenai.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8AEAEB911AB8B40086838546 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = SerenAI/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.serenai.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		53C07BD08BB69B4D35346562 /* Build configuration list for PBXNativeTarget "SerenAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				62D3476D21041C02AAEC4FBC /* Debug */,
+				8AEAEB911AB8B40086838546 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CA0E7C9FCEABD98B6AD0ADFC /* Build configuration list for PBXProject "SerenAI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0B073EB9809FB3791990F98A /* Debug */,
+				5B2D622C0D49A7E291638255 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		83A64D864F242F981538B999 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		28C46EE42206B0A4602D8D5B /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 83A64D864F242F981538B999 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		8A527CDC9AC232D88D95F9A5 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 83A64D864F242F981538B999 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 443EE2D34858425CF86DAD77 /* Project object */;
+}
